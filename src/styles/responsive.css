@@ -1,0 +1,200 @@
+/* ============================================================
+   RESPONSIVE — laptop, tablet, mobile
+   ============================================================ */
+
+@media (max-width: 1280px) {
+  .side-rail { display: none; }
+  .hero__float--top { right: 0; }
+  .hero__float--bottom { left: 0; }
+}
+
+@media (max-width: 1120px) {
+  .container { width: min(calc(100% - 64px), var(--container)); }
+  .navbar__nav { gap: 0; }
+  .navbar__link { padding-inline: 9px; font-size: 12px; }
+  .hero__layout { gap: 34px; }
+  .hero__name { font-size: clamp(44px, 5.6vw, 68px); }
+  .about__grid { gap: 46px; }
+  .projects__grid { gap: 14px; }
+  .project-card__content { padding: 18px; }
+  .opportunities__roles { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 1024px) {
+  html { scroll-padding-top: 72px; }
+  .section { padding: 100px 0; }
+  .navbar__nav { display: none; }
+  .navbar__cta { display: none; }
+  .navbar__toggle { display: grid; }
+  .navbar__actions { margin-left: auto; }
+
+  .hero { padding-top: 128px; }
+  .hero__layout { grid-template-columns: 1fr; gap: 40px; }
+  .hero__content { max-width: 720px; }
+  .hero__visual { min-height: 440px; }
+  .hero__orb { right: -180px; }
+  .hero__ring--outer { width: 400px; }
+  .hero-card { width: 300px; }
+  .hero__stats { margin-top: 44px; }
+
+  .about__grid { grid-template-columns: 1fr; gap: 44px; }
+  .about__copy { max-width: 760px; }
+  .about__cards { grid-template-columns: repeat(2, 1fr); }
+
+  .projects__heading-row { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .projects__heading-row .section-heading,
+  .projects__filters { margin-bottom: 30px; }
+  .projects__grid { grid-template-columns: repeat(2, 1fr); }
+
+  .resume__layout,
+  .contact__layout { grid-template-columns: 1fr; gap: 26px; }
+  .resume__info { display: grid; grid-template-columns: auto 1fr; gap: 0 24px; align-items: start; }
+  .resume__file-icon { grid-row: span 3; }
+  .resume__file-type,
+  .resume__info h3,
+  .resume__info > p:not(.resume__hint) { grid-column: 2; }
+  .resume__checks,
+  .resume__buttons,
+  .resume__hint { grid-column: 1 / -1; }
+  .resume__frame { height: 460px; }
+}
+
+@media (max-width: 768px) {
+  .container { width: min(calc(100% - 44px), var(--container)); }
+  .section { padding: 86px 0; }
+  .section-heading { margin-bottom: 42px; }
+  .section-heading__title { font-size: clamp(30px, 7vw, 44px); }
+
+  .hero { min-height: auto; padding-top: 122px; padding-bottom: 40px; }
+  .hero__name { font-size: clamp(40px, 9.4vw, 62px); }
+  .hero__headline { font-size: 19px; }
+  .hero__socials { gap: 16px; margin-top: 30px; }
+  .hero__visual { min-height: 400px; }
+  .hero__ring--outer { width: 350px; }
+  .hero__ring--inner { width: 280px; }
+  .hero__float { padding: 8px 10px; }
+  .hero__float--bottom { font-size: 9.5px; }
+  .hero__stats { grid-template-columns: repeat(3, 1fr); }
+  .hero__stat { flex-direction: column; align-items: flex-start; gap: 3px; margin-right: 14px; padding-right: 14px; }
+  .hero__stat--cta { grid-column: 1 / -1; justify-content: flex-start; border-right: 0; border-top: 1px solid var(--line); margin: 0; padding: 16px 0 0; }
+
+  .about-card { padding: 21px; }
+  .skills__grid { grid-template-columns: repeat(2, 1fr); }
+  .skills-card,
+  .skills-card--frontend,
+  .skills-card--backend { grid-column: span 1; min-height: 200px; }
+  .skills-card--frontend,
+  .skills-card--backend { padding-block: 22px; }
+
+  .projects__grid { grid-template-columns: 1fr; }
+  .project-card__desc { -webkit-line-clamp: 4; }
+  .project-thumb { height: 240px; }
+  .project-card__expand { opacity: 1; transform: none; }
+
+  .opportunities { padding-block: 60px; }
+  .opportunities__panel { padding: 30px 24px; }
+  .opportunities__top { flex-direction: column; gap: 22px; }
+  .opportunities__bottom { flex-direction: column; align-items: flex-start; gap: 18px; }
+
+  .contact-form,
+  .resume__info { padding: 24px; }
+  .footer__top { grid-template-columns: repeat(2, 1fr); gap: 34px; }
+  .footer__brand { grid-column: 1 / -1; }
+  .modal { padding: 26px 22px; }
+  .preview, .modal__preview { height: 170px; }
+}
+
+@media (max-width: 600px) {
+  .container { width: min(calc(100% - 32px), var(--container)); }
+  .brand__name small { display: none; }
+  .brand__name strong { font-size: 10px; }
+  .navbar { padding: 12px 0; }
+  .mobile-menu { padding-inline: 22px; }
+  .toast { top: 78px; right: 16px; }
+
+  .hero { padding-top: 112px; }
+  .hero__hello { margin-top: 24px; }
+  .hero__actions { gap: 8px; }
+  .hero__actions .action-btn { flex: 1 1 auto; min-width: 145px; padding-inline: 15px; }
+  .hero__actions .action-btn--ghost { flex: 0 0 auto; min-width: 0; }
+  .hero__socials-label { width: 100%; }
+  .hero__visual { min-height: 360px; }
+  .hero__ring--outer { width: 310px; }
+  .hero__ring--inner { width: 245px; }
+  .hero-card { width: min(280px, 84%); }
+  .hero-card__placeholder,
+  .hero-card__photo { height: 178px; }
+  .hero-card__body { padding: 14px; }
+  .hero__float--top { top: 4%; right: -4px; }
+  .hero__float--bottom { bottom: 4%; left: -4px; }
+  .hero__spark { display: none; }
+  .hero__stat strong { font-size: 21px; }
+  .hero__stat span { font-size: 10px; }
+
+  .about__copy { padding-left: 20px; }
+  .about__quote-mark { font-size: 58px; left: 14px; top: -18px; }
+  .about__cards { grid-template-columns: 1fr; }
+  .about-card--compact { grid-column: auto; }
+
+  .skills__grid { gap: 10px; }
+  .skills-card { padding: 19px; min-height: 190px; }
+  .skills-card h3 { font-size: 16px; }
+  .skills-card__tags { gap: 5px; }
+  .skill-tag { font-size: 9px; padding: 5px 8px; }
+
+  .projects__filters { width: 100%; }
+  .projects__filters button { flex: 1; justify-content: center; }
+  .project-card__number, .project-card__expand { opacity: 1; transform: none; }
+  .projects__foot { flex-direction: column; align-items: flex-start; }
+
+  .timeline-card { padding: 22px 20px; }
+  .timeline-card__topics { grid-template-columns: repeat(2, 1fr); }
+  .opportunities__roles { grid-template-columns: 1fr; }
+  .role-chip { min-height: 46px; }
+  .opportunities__meta { flex-direction: column; gap: 10px; }
+  .opportunities__bottom .action-btn { width: 100%; }
+
+  .resume__info { display: block; }
+  .resume__frame { height: 380px; }
+  .resume__buttons .action-btn { flex: 1 1 auto; }
+
+  .form-row { grid-template-columns: 1fr; gap: 0; }
+  .form-row .field { margin-top: 17px; }
+  .contact__available { display: none; }
+  .contact__socials > div a { flex: 1 1 auto; justify-content: center; }
+
+  .footer { padding-top: 58px; }
+  .footer__top { gap: 28px; }
+  .footer__bottom { flex-direction: column; align-items: flex-start; }
+  .modal__features { grid-template-columns: 1fr; }
+  .floating-actions { right: 16px; bottom: 18px; }
+  .fab { width: 46px; height: 46px; }
+  .fab--top { right: 18px; bottom: 76px; width: 38px; height: 38px; }
+  .fab__tooltip { display: none; }
+}
+
+@media (max-width: 400px) {
+  .brand__name strong { font-size: 8.5px; }
+  .brand__mark { width: 34px; height: 34px; }
+  .hero__name { font-size: 37px; }
+  .hero__headline { font-size: 17.5px; }
+  .hero__roles { font-size: 10px; }
+  .hero__socials { gap: 12px; }
+  .hero__socials a { font-size: 11px; }
+  .hero__float--top { right: -10px; }
+  .hero__float--bottom { left: -10px; }
+  .hero__stat { margin-right: 8px; padding-right: 8px; }
+  .section-heading__title { font-size: 29px; }
+  .skills__grid { grid-template-columns: 1fr; }
+  .skills-card,
+  .skills-card--frontend,
+  .skills-card--backend { min-height: 0; }
+  .contact-form, .resume__info, .opportunities__panel { padding-left: 18px; padding-right: 18px; }
+  .footer__top { grid-template-columns: 1fr; }
+}
+
+/* Touch devices: no hover-dependent affordances hidden. */
+@media (hover: none) {
+  .project-card__expand,
+  .skills-card__corner { opacity: 1; transform: none; }
+}
