@@ -115,8 +115,7 @@ export const projects = [
       'Multilingual application support',
     ],
     liveUrl: null,
-    githubUrl: null,
-    note: 'Repository not published yet.',
+    githubUrl: 'https://github.com/Tharunvip/Salon_App',
   },
   {
     id: 'ssvjc',
