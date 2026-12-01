@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tharunvip.github.io/Tharun_Portfolio/sitemap.xml
+Sitemap: https://tharunvip.github.io/New_Portfolio/sitemap.xml

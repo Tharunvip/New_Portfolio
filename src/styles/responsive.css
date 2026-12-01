@@ -123,7 +123,7 @@
   .hero__ring--inner { width: 245px; }
   .hero-card { width: min(280px, 84%); }
   .hero-card__placeholder,
-  .hero-card__photo { height: 178px; }
+  .hero-card__photo { width: 168px; height: 168px; }
   .hero-card__body { padding: 14px; }
   .hero__float--top { top: 4%; right: -4px; }
   .hero__float--bottom { bottom: 4%; left: -4px; }

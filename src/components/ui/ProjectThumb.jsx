@@ -11,6 +11,10 @@ import {
   Type,
   ImagePlus,
   MousePointer2,
+  Clock,
+  Bell,
+  Check,
+  Scissors,
 } from 'lucide-react'
 
 /**
@@ -154,6 +158,80 @@ function ChartVisual() {
   )
 }
 
+function OpsVisual() {
+  return (
+    <div className="pt-window">
+      <div className="pt-bar">
+        <span className="pt-dots"><i /><i /><i /></span>
+        <span className="pt-bar__title">nexusops / incident intelligence</span>
+      </div>
+      <div className="pt-ops">
+        <div className="pt-ops__side">
+          <span className="pt-pill"><LayoutDashboard size={11} /> Overview</span>
+          <span className="pt-line" />
+          <span className="pt-line pt-line--short" />
+          <span className="pt-line" />
+          <span className="pt-line pt-line--short" />
+        </div>
+        <div className="pt-ops__main">
+          <div className="pt-ops__kpis">
+            <span><b>128</b><i>open</i></span>
+            <span><b>96%</b><i>SLA met</i></span>
+            <span><b>24</b><i>assets</i></span>
+          </div>
+          <div className="pt-ops__rows">
+            <div className="pt-ops__row"><span className="pt-ops__dot" /><span className="pt-ops__label">Incident · VPN outage</span><span className="pt-ops__badge is-high">P1</span></div>
+            <div className="pt-ops__row"><span className="pt-ops__dot" /><span className="pt-ops__label">Service request · Laptop</span><span className="pt-ops__badge">P2</span></div>
+            <div className="pt-ops__row"><span className="pt-ops__dot" /><span className="pt-ops__label">Change · Access review</span><span className="pt-ops__badge is-ok">P3</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+function LateVisual() {
+  return (
+    <div className="pt-window">
+      <div className="pt-bar">
+        <span className="pt-dots"><i /><i /><i /></span>
+        <span className="pt-bar__title">late entry / approvals</span>
+      </div>
+      <div className="pt-late">
+        <div className="pt-late__head">
+          <span><Clock size={12} /> Late-entry requests</span>
+          <span className="pt-live">PENDING 3</span>
+        </div>
+        <div className="pt-late__cards">
+          <div className="pt-late__card"><span className="pt-late__avatar">A</span><span className="pt-late__who"><b>Aarthi S.</b><i>09:14 AM · awaiting faculty</i></span><span className="pt-late__ok"><Check size={10} /></span></div>
+          <div className="pt-late__card"><span className="pt-late__avatar">K</span><span className="pt-late__who"><b>Karthik R.</b><i>09:26 AM · approved</i></span><span className="pt-late__ok"><Check size={10} /></span></div>
+          <div className="pt-late__card"><span className="pt-late__avatar">M</span><span className="pt-late__who"><b>Meena V.</b><i>09:38 AM · awaiting HOD</i></span><span className="pt-late__ok"><Check size={10} /></span></div>
+        </div>
+        <div className="pt-late__foot"><Bell size={10} /> HOD notified · fine calculated</div>
+      </div>
+    </div>
+  )
+}
+
+function SalonVisual() {
+  return (
+    <div className="pt-stage">
+      <div className="pt-phone pt-phone--salon">
+        <div className="pt-phone__notch" />
+        <div className="pt-phone__head"><Scissors size={14} /> <span>VIP Salon Hub</span></div>
+        <div className="pt-salon__queue">
+          <span className="pt-salon__now"><b>NOW SERVING</b><i>A-014</i></span>
+          <span className="pt-salon__wait">~12 min wait</span>
+        </div>
+        <div className="pt-salon__row"><span className="pt-salon__icon"><Scissors size={9} /></span><span><b>Hair styling</b><i>Queue A-015</i></span><span className="pt-salon__badge">Booked</span></div>
+        <div className="pt-salon__row"><span className="pt-salon__icon"><Scissors size={9} /></span><span><b>Bridal makeup</b><i>Queue A-016</i></span><span className="pt-salon__badge">Booked</span></div>
+        <div className="pt-salon__row"><span className="pt-salon__icon"><Scissors size={9} /></span><span><b>Facial spa</b><i>Queue A-017</i></span><span className="pt-salon__badge">Booked</span></div>
+        <div className="pt-phone__tab"><i /><i /><i /><i /></div>
+      </div>
+    </div>
+  )
+}
+
 const visuals = {
   parking: ParkingVisual,
   mart: MartVisual,
@@ -161,6 +239,9 @@ const visuals = {
   beauty: BeautyVisual,
   portfolio: PortfolioVisual,
   chart: ChartVisual,
+  ops: OpsVisual,
+  late: LateVisual,
+  salon: SalonVisual,
 }
 
 export default function ProjectThumb({ visual, image, name }) {

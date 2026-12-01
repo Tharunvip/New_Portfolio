@@ -19,7 +19,7 @@ export const profile = {
   email: 'tharunvip65@gmail.com',
   /** Professional portrait (optimised from assets/Polished Teal Suit Portrait.png). */
   photoUrl: './profile.jpg',
-  resumeUrl: './',
+  resumeUrl: './resume.pdf',
   available: true,
   availabilityText: 'Available for Opportunities',
 
@@ -37,7 +37,7 @@ export const profile = {
     },
     portfolio: {
       label: 'Portfolio',
-      url: 'https://tharunvip.github.io/Tharun_Portfolio/',
+      url: 'https://tharunvip.github.io/New_Portfolio/',
       configured: true,
     },
     whatsapp: {
@@ -59,9 +59,9 @@ Looking forward to hearing from you.
 Regards`,
 
   stats: [
-    { value: '06', label: 'Featured Projects' },
+    { value: '09', label: 'Featured Projects' },
     { value: '05', label: 'Skill Domains' },
-    { value: '03', label: 'Live Demos' },
+    { value: '06', label: 'Live Demos' },
   ],
 }
 

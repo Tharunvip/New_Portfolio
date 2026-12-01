@@ -9,6 +9,7 @@ import Modal from '../ui/Modal'
 import ActionButton from '../ui/ActionButton'
 
 const filters = ['All', 'Mobile', 'Web']
+const totalProjects = String(projects.length).padStart(2, '0')
 
 export default function Projects() {
   const [filter, setFilter] = useState('All')
@@ -57,7 +58,7 @@ export default function Projects() {
             <Reveal key={project.id} className="project-card" delay={(i % 3) * 90}>
               <div className="project-card__media">
                 <ProjectThumb visual={project.visual} image={project.image} name={project.name} />
-                <span className="project-card__number">{project.number} / 06</span>
+                <span className="project-card__number">{project.number} / {totalProjects}</span>
                 <button className="project-card__expand" onClick={() => setSelected(project)} aria-label={`View details for ${project.name}`}>
                   <ArrowUpRight size={18} />
                 </button>
@@ -103,7 +104,7 @@ export default function Projects() {
       <Modal
         open={Boolean(selected)}
         onClose={() => setSelected(null)}
-        eyebrow={selected ? `${selected.number} / 06 — ${selected.category.join(' · ')}` : ''}
+        eyebrow={selected ? `${selected.number} / ${totalProjects} — ${selected.category.join(' · ')}` : ''}
         title={selected?.name || ''}
       >
         {selected && (

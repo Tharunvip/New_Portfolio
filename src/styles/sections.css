@@ -187,12 +187,15 @@
 .hero-card__body { position: relative; padding: 18px; }
 .hero-card__placeholder {
   position: relative;
-  height: 208px;
+  width: 196px;
+  height: 196px;
+  margin: 4px auto 0;
   display: grid;
   place-items: center;
-  border: 1px solid var(--line);
-  border-radius: 12px;
+  border: 3px solid rgba(106, 162, 255, 0.5);
+  border-radius: 50%;
   background: radial-gradient(circle at 50% 30%, rgba(106, 162, 255, 0.16), transparent 62%), linear-gradient(150deg, #141a2b, #0b0e17);
+  box-shadow: 0 0 0 6px rgba(106, 162, 255, 0.07), 0 18px 38px rgba(0, 0, 0, 0.35);
   overflow: hidden;
 }
 .hero-card__placeholder::after {
@@ -224,8 +227,17 @@
   letter-spacing: 0.18em;
   color: var(--faint);
 }
-.hero-card__photo { width: 100%; height: 208px; object-fit: cover; border-radius: 12px; }
-.hero-card__meta { display: flex; flex-direction: column; gap: 3px; padding-top: 15px; }
+.hero-card__photo {
+  display: block;
+  width: 196px;
+  height: 196px;
+  margin: 4px auto 0;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid rgba(106, 162, 255, 0.5);
+  box-shadow: 0 0 0 6px rgba(106, 162, 255, 0.07), 0 18px 38px rgba(0, 0, 0, 0.35);
+}
+.hero-card__meta { display: flex; flex-direction: column; align-items: center; gap: 3px; padding-top: 15px; text-align: center; }
 .hero-card__name { font-family: var(--font-display); font-size: 14px; font-weight: 600; }
 .hero-card__role { font-size: 11px; color: var(--muted); }
 .hero-card__location { display: inline-flex; align-items: center; gap: 5px; margin-top: 5px; font-family: var(--font-mono); font-size: 9px; color: var(--faint); }
@@ -639,7 +651,7 @@
   display: grid;
   place-items: center;
   border: 1px solid var(--line-strong);
-  border-radius: 11px;
+  border-radius: 50%;
   background: linear-gradient(140deg, var(--accent-soft), var(--violet-soft));
   font-family: var(--font-display);
   font-size: 13px;
