@@ -25,7 +25,7 @@ export function handleLinkClick(link, event) {
 
 /** Build a WhatsApp click-to-chat URL with a pre-filled professional message. */
 export function getWhatsAppUrl(link = profile.links.whatsapp, message = profile.whatsappMessage) {
-  if (!link?.configured || !link.number) return null
+  if (!link?.number) return null
   const number = String(link.number).replace(/[^\d]/g, '')
   if (!number) return null
   return `https://wa.me/${number}?text=${encodeURIComponent(message)}`

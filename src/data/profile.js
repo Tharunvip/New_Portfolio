@@ -42,8 +42,8 @@ export const profile = {
     },
     whatsapp: {
       label: 'WhatsApp',
-      number: '8977859992', // EDIT: replace with your number including country code (+91)
-      configured: false,
+      number: '918977859992', // +91 country code included for wa.me
+      configured: true,
     },
   },
 
